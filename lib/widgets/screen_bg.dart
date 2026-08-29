@@ -10,21 +10,21 @@ class ScreenBg extends StatelessWidget {
     required this.child,
   });
 
-
   @override
   Widget build(BuildContext context) {
     return Stack(
       children: [
         SafeArea(
           child: SvgPicture.asset(
-            width: double.maxFinite,
             height: double.maxFinite,
+            width: double.maxFinite,
             fit: BoxFit.cover,
-            AssetPaths.backgroundSVG
+            AssetPaths.backgroundSVG,
           ),
         ),
         child,
-      ],
+      ]
     );
   }
 }
+
