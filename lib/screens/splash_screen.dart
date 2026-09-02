@@ -2,7 +2,7 @@ import 'package:assignment_taskmanager/utils/asset_paths.dart';
 import 'package:assignment_taskmanager/widgets/screen_bg.dart';
 import 'package:flutter/material.dart';
 
-import 'main_nav_screen.dart';
+import 'task_list_screen.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -22,7 +22,7 @@ class _SplashScreenState extends State<SplashScreen> {
   Future<void> moveToNextScreen() async {
     await Future.delayed(Duration(seconds: 3));
     
-    Navigator.pushReplacement(context, MaterialPageRoute(builder: (context) => MainNavScreen()));
+    Navigator.pushReplacement(context, MaterialPageRoute(builder: (context) => TaskListScreen()));
   }
 
   @override

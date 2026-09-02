@@ -5,13 +5,13 @@ class TaskModel {
   bool isCompleted;
 
   TaskModel({
-    required  this.id,
+    required this.id,
     required this.title,
-    this.description = ' ',
-    this.isCompleted = false,
+    this.description = '',
+    this.isCompleted = false
   });
 
-  Map<String, dynamic> toJson(){
+  Map<String, dynamic> toJson() {
     return {
       'id': id,
       'title': title,
@@ -20,12 +20,12 @@ class TaskModel {
     };
   }
 
-  factory TaskModel.fromJson(Map<String, dynamic> json){
+  factory TaskModel.fromJson(Map<String, dynamic> json) {
     return TaskModel(
-      id: json['id'],
-      title: json['title'],
-      description: json['description'],
-      isCompleted: json['isCompleted']
+        id: json['id'],
+        title: json['title'],
+        description: json['description'],
+        isCompleted: json['isCompleted']
     );
   }
 }
